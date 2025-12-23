@@ -1,0 +1,3 @@
+identify and fix layout bugs.
+
+Refactor it into a reusable component
